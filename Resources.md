@@ -11,3 +11,7 @@ New to Brawl hacking? Want to help, but don't know where to start? Pick your are
 # Movesets (PSAs)
 
 **STUFF GOES HERE**
+
+# Characters
+
+[[Adding characters with BrawlEx]]
