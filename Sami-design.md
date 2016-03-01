@@ -1,5 +1,6 @@
 **Character**- Sami
-Personality and Game Plan- The outspoken Commanding Officer of Orange Star. Her Playstyle will mirror her style of Action in the Advanced Wars franchise. Her game plan is to use projectiles as openers for other moves in a gun blazing type of manner to attribute to her outspoken nature. But the cost her style is that she is easier to kill (Similar to ZSS). Her overall movement is faster than Snake to help her chain attacks.
+
+**Personality and Game Plan**- The outspoken Commanding Officer of Orange Star. Her Playstyle will mirror her style of Action in the Advanced Wars franchise. Her game plan is to use projectiles as openers for other moves in a gun blazing type of manner to attribute to her outspoken nature. But the cost her style is that she is easier to kill (Similar to ZSS). Her overall movement is faster than Snake to help her chain attacks.
 
 **Normals**
 Jab- 2-4 hit jab that will knock the opponent back (undecided at moment).
